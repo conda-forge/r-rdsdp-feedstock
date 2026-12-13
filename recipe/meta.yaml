@@ -3,7 +3,7 @@
 
 package:
   name: r-rdsdp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dd462374f38ae45791c024805582e1275936cb96c2127fd2dceeb3df0f18bfdd
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
